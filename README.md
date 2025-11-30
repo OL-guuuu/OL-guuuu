@@ -20,6 +20,14 @@ Leadership
 Certifications
 Technical Support Fundamentals
 
+## Artwork Concepts
+
+### "No One" - Surreal Illustration
+A minimalistic surreal illustration titled "No One": an empty wooden chair in the center of a quiet, dimly lit room, soft light coming from a window but no person is present, subtle dust particles floating in the light beam, muted colors, calm and slightly melancholic mood, high-resolution digital art.
+
+### "No One" - Abstract Version
+An abstract digital artwork representing "no one": a soft gradient background fading from deep blue to black, a faint human-shaped silhouette made only of light slowly dissolving into the background, minimalistic, contemplative, high-resolution.
+
 
 
 <!---
